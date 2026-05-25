@@ -7,7 +7,9 @@ spring:
   data:
     mongodb:
       database: AngomaTours
-      uri: mongodb+srv://ciropoma_db:yZ2uIezkd2qR4KOX@cluster0.dhuboqy.mongodb.net/?retryWrites=true&w=majority
+      uri: mongodb+srv://lucianaruizcahuas_db_user:BJ5WwNXuP29fWZgr@cluster0.lbifc5e.mongodb.net/AngomaTours?retryWrites=true&w=majority
+ # uri: mongodb+srv://lucianaruizcahuas_db_user:BJ5WwNXuP29fWZgr@cluster0.lbifc5e.mongodb.net/AngomaTours?retryWrites=true&w=majority
+
       # database: AngomaTours
       # uri:  mongodb+srv://ciropoma_db:yZ2uIezkd2qR4KOX@cluster0.dhuboqy.mongodb.net/?retryWrites=true&w=majority
     
@@ -17,4 +19,4 @@ springdoc:
     path: /api-docs
   swagger-ui:
     enabled: true
-    path: /swagger-ui.html1
+    path: /swagger-ui.html
