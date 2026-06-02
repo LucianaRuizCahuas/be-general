@@ -7,7 +7,7 @@ import org.springframework.data.mongodb.core.mapping.Document;
 import java.time.LocalDateTime;
 
 @Data
-@Document(collection = "customer")
+@Document(collection = "customer") //http://localhost:8086/webjars/swagger-ui/index.html#/
 public class Customer {
 
     @Id
